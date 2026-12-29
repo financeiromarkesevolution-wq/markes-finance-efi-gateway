@@ -1,0 +1,9 @@
+{
+  "name": "markes-finance-efi-gateway",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {}
+}
